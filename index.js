@@ -14,3 +14,8 @@ console.log(greeting)*/
 /*let isStudent = true;
 let message = isStudent ? "You're a student" : "You're not a student";
 console.log(message);*/
+
+let purchaseAmount = 125;
+let discount = purchaseAmount >= 100 ? 10 : 0;
+console.log(`Your total is ${purchaseAmount - purchaseAmount * (discount)}`);
+
